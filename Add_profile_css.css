@@ -1,0 +1,144 @@
+:root {
+    --atlas-blue: #2563eb;
+    --atlas-bg: #f8fafc;
+    --card-bg: #ffffff;
+    --text-main: #1a202c;
+    --text-muted: #718096;
+    --sidebar-border: #e2e8f0;
+    --radius: 16px;
+}
+
+/* --- MAIN CONTENT AREA --- */
+.main-content {
+    flex: 1;
+    /* This margin matches your 260px sidebar so content isn't hidden behind it */
+    
+    padding: 60px 40px;
+    display: flex;
+    justify-content: center;
+    background-color: var(--atlas-bg);
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+.profile-container {
+    width: 100%;
+    max-width: 800px;
+}
+
+.profile-header {
+    margin-bottom: 30px;
+}
+
+.profile-header h1 {
+    font-size: 1.8rem;
+    margin: 10px 0 0 0;
+    color: var(--text-main);
+}
+
+/* ---Back to page--- */
+.btn-back {
+    text-decoration: none;
+    color: var(--atlas-blue); 
+    font-size: 0.9rem;
+    font-weight: 600;          
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.2s;
+    margin-bottom: 10px;      
+}
+
+
+.btn-back:hover {
+    opacity: 0.8;            
+}
+/* ---FORM CARD --- */
+.tenant-info-card {
+    background-color: var(--card-bg);
+    border-radius: var(--radius);
+    padding: 40px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.04);
+    border: 1px solid var(--sidebar-border);
+}
+
+.tenant-info-card h3 {
+    margin-top: 0;
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+    color: var(--text-main);
+    border-bottom: 1px solid #f1f5f9;
+    padding-bottom: 15px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.input-box label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background-color: #f8fafc;
+    color: var(--text-main);
+    font-size: 0.95rem;
+    box-sizing: border-box;
+    transition: all 0.2s ease;
+    outline: none;
+}
+
+
+.input-box input:focus {
+    background-color: #ffffff;
+    border-color: var(--atlas-blue);
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+.card-footer {
+    margin-top: 40px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.btn-edit {
+    background-color: #1a202c;
+    color: white;
+    border: none;
+    padding: 14px 45px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-edit:hover {
+    background-color: var(--atlas-blue);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+}
+
+/* Responsive: Stack inputs on mobile */
+@media (max-width: 768px) {
+    .main-content {
+        margin-left: 0;
+        padding: 20px;
+    }
+    
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+}
